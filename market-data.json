@@ -1,0 +1,197 @@
+{
+  "brandName": "BROKER MARKET",
+  "logoPath": "./assets/broker-logo.jpg",
+  "searchPlaceholder": "Cari senjata, peluru, barham, atau barang disnaker...",
+  "footerDescription": "Marketplace modern & minimalis untuk semua kebutuhan transaksi Anda. Cepat, rapi, dan transparan.",
+  "copyright": "© 2026 BROKER MARKET. Seluruh hak cipta dilindungi.",
+  "paymentMethods": "Uang IC AEEEEE",
+  "categories": [
+    {
+      "id": "senjata",
+      "name": "Senjata",
+      "subtitle": "Pistol, SMG, Rifle & Melee",
+      "icon": "crosshair"
+    },
+    {
+      "id": "peluru",
+      "name": "Peluru",
+      "subtitle": "Ammo 9mm, 5.56, Shotgun",
+      "icon": "ammo"
+    },
+    {
+      "id": "barham",
+      "name": "Barham",
+      "subtitle": "Item khusus & paket terbatas",
+      "icon": "crate"
+    },
+    {
+      "id": "barang-disnaker",
+      "name": "Barang Disnaker",
+      "subtitle": "Bahan baku, alat & hasil kerja",
+      "icon": "briefcase"
+    }
+  ],
+  "products": [
+    {
+      "id": "p-1798344838050",
+      "name": "kontok",
+      "category": "senjata",
+      "badge": "Official",
+      "price": 15000,
+      "stock": 10,
+      "featured": false,
+      "tint": "#F4F6F8",
+      "icon": "crosshair",
+      "image": "./assets/uploads/img-1798344838047-ca6688af.png"
+    },
+    {
+      "id": "p-01",
+      "name": "Tactical Pistol 9mm Standard",
+      "category": "senjata",
+      "badge": "Official",
+      "price": 1499000,
+      "stock": 12,
+      "featured": true,
+      "tint": "#F3F5F8",
+      "icon": "crosshair",
+      "image": "./assets/uploads/img-1798344749937-8a1f519f.png"
+    },
+    {
+      "id": "p-02",
+      "name": "Box Peluru 9mm (Isi 50 Butir)",
+      "category": "peluru",
+      "badge": "Official",
+      "price": 250000,
+      "stock": 67,
+      "featured": true,
+      "tint": "#F4F7F5",
+      "icon": "ammo",
+      "image": "./assets/uploads/img-1798345055890-5728d472.png"
+    },
+    {
+      "id": "p-05",
+      "name": "Compact SMG Tactical Matte Black",
+      "category": "senjata",
+      "badge": "Official",
+      "price": 3450000,
+      "stock": 6,
+      "featured": false,
+      "tint": "#F6F5F3",
+      "icon": "crosshair",
+      "image": ""
+    },
+    {
+      "id": "p-06",
+      "name": "Assault Rifle 5.56 Modular Edition",
+      "category": "senjata",
+      "badge": "Official",
+      "price": 5800000,
+      "stock": 4,
+      "featured": false,
+      "tint": "#F2F4F7",
+      "icon": "crosshair",
+      "image": ""
+    },
+    {
+      "id": "p-07",
+      "name": "Box Peluru Rifle 5.56 (Isi 60 Butir)",
+      "category": "peluru",
+      "badge": "Official",
+      "price": 480000,
+      "stock": 54,
+      "featured": false,
+      "tint": "#F7F6F1",
+      "icon": "ammo",
+      "image": ""
+    },
+    {
+      "id": "p-08",
+      "name": "Shotgun Shells 12-Gauge Pack (Isi 25)",
+      "category": "peluru",
+      "badge": "Official",
+      "price": 390000,
+      "stock": 41,
+      "featured": false,
+      "tint": "#F3F6F5",
+      "icon": "ammo",
+      "image": ""
+    },
+    {
+      "id": "p-09",
+      "name": "Barham Lockpick Pro Kit (5 pcs)",
+      "category": "barham",
+      "badge": "Official",
+      "price": 315000,
+      "stock": 27,
+      "featured": false,
+      "tint": "#F7F3F5",
+      "icon": "crate",
+      "image": ""
+    },
+    {
+      "id": "p-10",
+      "name": "Barham Tactical Armor Vest Heavy",
+      "category": "barham",
+      "badge": "Official",
+      "price": 750000,
+      "stock": 19,
+      "featured": false,
+      "tint": "#F2F7F6",
+      "icon": "crate",
+      "image": ""
+    },
+    {
+      "id": "p-11",
+      "name": "Kayu Olahan Grade-A (Bundle 50x)",
+      "category": "barang-disnaker",
+      "badge": "Official",
+      "price": 185000,
+      "stock": 120,
+      "featured": false,
+      "tint": "#F5F5F4",
+      "icon": "briefcase",
+      "image": ""
+    },
+    {
+      "id": "p-12",
+      "name": "Besi Batangan & Kain Disnaker Pack",
+      "category": "barang-disnaker",
+      "badge": "Official",
+      "price": 275000,
+      "stock": 85,
+      "featured": false,
+      "tint": "#F4F6F8",
+      "icon": "briefcase",
+      "image": ""
+    }
+  ],
+  "footerColumns": [
+    {
+      "title": "Kategori",
+      "links": [
+        "Senjata",
+        "Peluru",
+        "Barham",
+        "Barang Disnaker"
+      ]
+    },
+    {
+      "title": "Bantuan",
+      "links": [
+        "Pusat Bantuan",
+        "Cara Pemesanan",
+        "Cek Stok",
+        "Syarat & Ketentuan"
+      ]
+    },
+    {
+      "title": "Tentang Kami",
+      "links": [
+        "Tentang BROKER MARKET",
+        "Mitra Penjual",
+        "Keamanan Transaksi",
+        "Kontak"
+      ]
+    }
+  ]
+}
