@@ -1,0 +1,12 @@
+{
+  "name": "broker-market",
+  "version": "1.0.0",
+  "description": "BROKER MARKET — Desktop Marketplace + Discord OAuth2 + Admin Mode",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
